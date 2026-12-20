@@ -1,0 +1,19 @@
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+
+# Local datasets
+data/*.csv
+powerbi/sales_analysis_data.csv
+
+# Credentials
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
